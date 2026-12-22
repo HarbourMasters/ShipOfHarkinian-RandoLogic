@@ -13,7 +13,8 @@
 # always turn around and go back the way they came.
 
 define dmc_upper_to_pots():
-    can_use(RG_HOVER_BOOTS) or bunny_hood() or (is_adult() and (flag(LOGIC_DMC_BOULDER) or trick(RT_DMC_BOULDER_SKIP)))
+    can_use(RG_HOVER_BOOTS) or (bunny_hood() and (is_adult() or trick(RT_UNINTUITIVE_JUMPS))) or 
+    (is_adult() and (flag(LOGIC_DMC_BOULDER) or trick(RT_DMC_BOULDER_SKIP)))
 
 define dmc_pots_to_pad():
     can_use(RG_HOVER_BOOTS) or (bunny_hood() and (is_adult() or has(RG_CLIMB))) or can_use(RG_HOOKSHOT) or
